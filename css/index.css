@@ -1,0 +1,81 @@
+.container{
+  max-width: 1100px;
+}
+body{
+    font-family: sans-serif;
+}
+.outer{
+    background-color: #24353F;
+    height: 100vh;
+}
+.iner{
+    width: 55%;
+    box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+}
+.iner h1{
+    font-size: 40px;
+    color: rgb(23, 162, 184);
+}
+.iner input{
+border:2px solid #CED4DA;
+ background-color:transparent ;
+ color: white ;
+ width: 90%;
+ font-size: 16px;
+}
+.iner input:focus {
+  outline: none !important;
+  box-shadow: none !important; 
+  border-color: #52799F !important;
+}
+.iner input::placeholder {
+  color: white;
+  opacity: 0.6;
+}
+.iner  button{
+    background-color: transparent;
+    border: 1px solid rgb(23, 162, 184) ;
+    width: 100%;
+    transition: all 0.5s;
+}
+.iner  button{
+ color: rgb(23, 162, 184) ;
+ transition: all 0.5s;
+}
+.iner  button:hover{
+    color: white;
+}
+.iner button:hover{
+    background-color: rgb(23, 162, 184);
+}
+.iner .buttonn{
+   width: 90%;
+}
+a.sign{
+ text-decoration: none;
+ color: white;
+}
+a.sign:hover{
+text-decoration: underline;
+}
+.navbar{
+    background-color: #24353F;
+     box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1) ;
+}
+.nav-logo{
+    font-size: 20px; 
+}
+a.logout{
+    border-color: #FFC107 !important;
+    transition: all 0.3s;
+}
+a.logout:hover{
+    background-color:#FFC107 ;
+    color: white;
+
+}
+.navbar-toggler:focus {
+    text-decoration: none;
+    outline: 0;
+     box-shadow: 0 0 0; 
+}

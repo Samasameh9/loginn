@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- font awesome -->
+    <link rel="stylesheet" href="./../css/all.min.css" />
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="./../css/bootstrap.min.css" />
+    <!-- main stylesheet -->
+    <link rel="stylesheet" href="./../css/index.css" />
+    <link rel="stylesheet" href="./../css/media.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="outer overflow-auto">
+      <div
+        class="mx-auto mt-5 xs-width-70 sm-width-60 md-width-70 iner py-5 text-white d-flex flex-column align-items-center"
+      >
+        <h1 class="text-center">Smart Login System</h1>
+        <input
+          oninput="checkvalidation(this)"
+          type="text"
+          class="mx-3 px-2 mt-3 pt-1 pb-2 rounded-2"
+          name="name"
+          id="inputname"
+          placeholder="Enter your name"
+        />
+        <div class="alert alert-danger p-2 my-1 rounded-3 d-none w-75">
+          <ul >User name is invalid<li>Letters only</li>
+          <li>maximum 20 Letters</li>
+        <li>minimum 3 letters</li></ul>
+        </div>
+        <input
+          oninput="checkvalidation(this)"
+          type="email"
+          class="mx-3 px-2 mt-3 pt-1 pb-2 rounded-2"
+          name="email"
+          id="inputemail"
+          placeholder="Enter your email"
+        />
+        <div class="alert alert-danger p-2 my-1 rounded-3 d-none w-75">
+          <ul> User email is invalid <li>example@domain.com</li>
+            <li>example@domain.net</li>
+          </ul>
+        </div>
+        <input
+          oninput="checkvalidation(this)"
+          type="password"
+          class="mx-3 px-2 mt-3 pt-1 pb-2 rounded-2"
+          name="password"
+          id="inputpassword"
+          placeholder="Enter password"
+        />
+        <div class="alert alert-danger p-2 my-1 rounded-3 d-none w-75">
+          <ul>User password is invalid <li>start with capital letter</li>
+          <li>between start and special character add word character min 1 max 5</li>
+            <li>add special character</li>
+          <li>maximum 10 after special character </li>
+        </ul>
+        </div>
+        <div
+          class="text-danger d-flex justify-content-center pt-3 d-none"
+          id="message"
+        >
+          All inputs is required
+        </div>
+        <button
+          class="btn mt-4 py-1 text-decoration-none buttonn"
+          onclick="createuser(); checkAllInputsFilled()"
+          id="signupbutton"
+        >
+          Sign Up
+        </button>
+        <div class="d-flex mt-3">
+          <p>You have an account?</p>
+          <a href="./../index.html" class="text-white ps-1 sign"> Signin</a>
+        </div>
+      </div>
+    </div>
+    <script src="./../js/bootstrap.bundle.min.js"></script>
+    <script src="./../js/index.js"></script>
+  </body>
+</html>

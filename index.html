@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- font awesome -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!-- main stylesheet -->
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+    <title>Login</title>
+  </head>
+  <body>
+    <div class="outer overflow-auto">
+      <div
+        class="mx-auto mt-5 xs-width-70 sm-width-60 md-width-70 lg-width-70 iner py-5 text-white d-flex flex-column align-items-center"
+      >
+        <h1 class="text-center">Smart Login System</h1>
+        <input
+          type="email"
+          class="mx-3 px-2 mt-3 pt-1 pb-2 rounded-2"
+          placeholder="Enter your email"
+          id="loginemail"
+          name="email"
+        />
+        <input
+          type="password"
+          class="mx-3 px-2 mt-3 pt-1 pb-2 rounded-2"
+          placeholder="Enter your password"
+          id="loginpassword"
+          name="password"
+        />
+        <div
+          class="text-danger d-flex justify-content-center pt-3 d-none"
+          id="loginmessage"
+        >
+          <p>All inputs is required</p>
+        </div>
+        <button class="btn mt-4 py-1 buttonn" onclick="loginuser()">
+          Login
+        </button>
+        <div class="d-flex mt-3">
+          <p>Don't have an account?</p>
+          <a href="./pages/signup.html" class="text-white ps-1 sign">
+            Sign up</a
+          >
+        </div>
+      </div>
+    </div>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
